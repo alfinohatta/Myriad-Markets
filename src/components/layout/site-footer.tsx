@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Github, Linkedin, Twitter } from "lucide-react";
 import { Icons } from "@/components/icons";
 import { Button } from "@/components/ui/button";
 
@@ -49,8 +50,22 @@ export function SiteFooter() {
           <p className="text-sm text-foreground/60">
             &copy; {currentYear} Myriad Markets. All rights reserved.
           </p>
-          <div className="flex items-center gap-2 mt-4 md:mt-0">
-            {/* Social Icons would go here */}
+          <div className="flex items-center gap-1 mt-4 md:mt-0">
+             <Button variant="ghost" size="icon" asChild>
+                <Link href="#" aria-label="Twitter">
+                    <Twitter className="h-5 w-5" />
+                </Link>
+             </Button>
+             <Button variant="ghost" size="icon" asChild>
+                <Link href="#" aria-label="GitHub">
+                    <Github className="h-5 w-5" />
+                </Link>
+             </Button>
+             <Button variant="ghost" size="icon" asChild>
+                <Link href="#" aria-label="LinkedIn">
+                    <Linkedin className="h-5 w-5" />
+                </Link>
+             </Button>
           </div>
         </div>
       </div>
