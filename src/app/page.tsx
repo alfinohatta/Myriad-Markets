@@ -12,6 +12,7 @@ import { PlaceHolderImages, type ImagePlaceholder } from "@/lib/placeholder-imag
 import { MarketCategory, Testimonial, faqData, marketCategories, testimonials, Partner, partners } from "@/lib/placeholder-data";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { CheckCircle, ChevronRight, TrendingUp } from "lucide-react";
+import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
 
 function HeroSection() {
   const heroImage = PlaceHolderImages.find(img => img.id === 'hero-hyperrealistic');
@@ -246,27 +247,39 @@ function TestimonialsSection() {
             See what our users are saying about their experience on Myriad.
           </p>
         </div>
-        <div className="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {testimonials.map((testimonial: Testimonial) => {
-             const image = PlaceHolderImages.find(img => img.id === testimonial.imageId);
-            return (
-            <Card key={testimonial.name} className="flex flex-col">
-              <CardContent className="p-6 flex-grow">
-                <p className="text-foreground/80">"{testimonial.quote}"</p>
-              </CardContent>
-              <CardHeader className="flex flex-row items-center gap-4 pt-0">
-                 <Avatar>
-                   {image && <AvatarImage src={image.imageUrl} alt={testimonial.name} data-ai-hint={image.imageHint} />}
-                  <AvatarFallback>{testimonial.name.charAt(0)}</AvatarFallback>
-                </Avatar>
-                <div>
-                  <p className="font-bold">{testimonial.name}</p>
-                  <p className="text-sm text-foreground/60">{testimonial.handle}</p>
-                </div>
-              </CardHeader>
-            </Card>
-          )})}
-        </div>
+        <Carousel
+          opts={{
+            align: "start",
+            loop: true,
+          }}
+          className="w-full max-w-xs sm:max-w-lg md:max-w-2xl lg:max-w-4xl xl:max-w-6xl mx-auto mt-12"
+        >
+          <CarouselContent className="-ml-8">
+            {testimonials.map((testimonial: Testimonial) => {
+               const image = PlaceHolderImages.find(img => img.id === testimonial.imageId);
+              return (
+              <CarouselItem key={testimonial.name} className="pl-8 basis-full md:basis-1/2 lg:basis-1/3">
+                <Card className="flex flex-col h-full bg-card/70 backdrop-blur-sm">
+                  <CardContent className="p-6 flex-grow">
+                    <p className="text-foreground/80">"{testimonial.quote}"</p>
+                  </CardContent>
+                  <CardHeader className="flex flex-row items-center gap-4 pt-0">
+                     <Avatar>
+                       {image && <AvatarImage src={image.imageUrl} alt={testimonial.name} data-ai-hint={image.imageHint} />}
+                      <AvatarFallback>{testimonial.name.charAt(0)}</AvatarFallback>
+                    </Avatar>
+                    <div>
+                      <p className="font-bold">{testimonial.name}</p>
+                      <p className="text-sm text-foreground/60">{testimonial.handle}</p>
+                    </div>
+                  </CardHeader>
+                </Card>
+              </CarouselItem>
+            )})}
+          </CarouselContent>
+          <CarouselPrevious />
+          <CarouselNext />
+        </Carousel>
       </div>
     </section>
   );
