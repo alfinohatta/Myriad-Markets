@@ -14,7 +14,7 @@ import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { CheckCircle, ChevronRight, TrendingUp } from "lucide-react";
 
 function HeroSection() {
-  const heroImage = PlaceHolderImages.find(img => img.id === 'hero-3d-abstract');
+  const heroImage = PlaceHolderImages.find(img => img.id === 'hero-hyperrealistic');
   return (
     <section className="relative w-full h-[70vh] min-h-[500px] max-h-[720px] overflow-hidden">
       {heroImage && (
@@ -98,7 +98,7 @@ function MarketsSection() {
 }
 
 function AboutSection() {
-  const aboutImage = PlaceHolderImages.find(p => p.id === 'about-team');
+  const aboutImage = PlaceHolderImages.find(p => p.id === 'about-hyperrealistic');
   return (
     <section id="about" className="py-16 md:py-24 bg-secondary">
       <div className="container grid md:grid-cols-2 gap-12 items-center">

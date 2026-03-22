@@ -24,7 +24,7 @@ import { cn } from "@/lib/utils";
 import { ArrowDownRight, ArrowUpRight, MoreHorizontal } from "lucide-react";
 
 export default function PortfolioPage() {
-  const userImage = PlaceHolderImages.find((p) => p.id === "portfolio-user");
+  const userImage = PlaceHolderImages.find((p) => p.id === "portfolio-user-hyperrealistic");
   const { totalValue, totalPnl, pnlPercentage } = userPortfolio;
   return (
     <div className="flex min-h-screen w-full flex-col">

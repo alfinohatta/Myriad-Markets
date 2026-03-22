@@ -1,82 +1,82 @@
 {
   "placeholderImages": [
     {
-      "id": "hero-3d-abstract",
-      "description": "Photorealistic 3D render of floating translucent spheres and cubes in a minimalist white void",
-      "imageUrl": "https://picsum.photos/seed/hero-realistic/1920/1080",
-      "imageHint": "photorealistic abstract"
+      "id": "hero-hyperrealistic",
+      "description": "Hyper-realistic 3D render of iridescent glass sculptures floating in a bright, ethereal void, with complex refractions and vibrant, glowing light.",
+      "imageUrl": "https://picsum.photos/seed/hero-vibrant/1920/1080",
+      "imageHint": "hyperrealistic iridescent glass"
     },
     {
-      "id": "market-space",
-      "description": "Photorealistic 3D render of a satellite orbiting Earth, with detailed continents and clouds",
-      "imageUrl": "https://picsum.photos/seed/space-realistic/600/400",
-      "imageHint": "3d satellite earth"
+      "id": "market-geopolitics",
+      "description": "Hyper-realistic 3D render of a glowing, translucent globe showing complex networks of international connections.",
+      "imageUrl": "https://picsum.photos/seed/geo-vibrant/600/400",
+      "imageHint": "hyperrealistic glowing globe"
     },
     {
-      "id": "market-biotech",
-      "description": "Photorealistic 3D render of a DNA double helix, glowing with internal light",
-      "imageUrl": "https://picsum.photos/seed/biotech-realistic/600/400",
-      "imageHint": "3d dna helix"
+      "id": "market-entertainment",
+      "description": "Hyper-realistic render of a futuristic cinema with holographic screens displaying vibrant, abstract film scenes.",
+      "imageUrl": "https://picsum.photos/seed/ent-vibrant/600/400",
+      "imageHint": "hyperrealistic futuristic cinema"
     },
     {
-      "id": "market-ai",
-      "description": "Photorealistic 3D render of a humanoid robot's face, with intricate wiring visible",
-      "imageUrl": "https://picsum.photos/seed/ai-realistic/600/400",
-      "imageHint": "3d robot face"
+      "id": "market-environment",
+      "description": "Hyper-realistic render of a lush, vibrant forest with bioluminescent plants and glowing water streams.",
+      "imageUrl": "https://picsum.photos/seed/env-vibrant/600/400",
+      "imageHint": "hyperrealistic glowing forest"
     },
     {
-      "id": "market-supplychain",
-      "description": "Photorealistic 3D render of a massive container ship navigating through a calm ocean",
-      "imageUrl": "https://picsum.photos/seed/supply-realistic/600/400",
-      "imageHint": "3d cargo ship"
+      "id": "market-science",
+      "description": "Hyper-realistic 3D render of a complex atomic structure, with glowing particles and intricate energy fields.",
+      "imageUrl": "https://picsum.photos/seed/sci-vibrant/600/400",
+      "imageHint": "hyperrealistic atomic structure"
     },
     {
-      "id": "market-renewables",
-      "description": "Photorealistic 3D render of a vast field of solar panels reflecting the sun",
-      "imageUrl": "https://picsum.photos/seed/renew-realistic/600/400",
-      "imageHint": "3d solar panels"
+      "id": "market-economy",
+      "description": "Hyper-realistic 3D render of a complex, glowing city skyline made of financial data charts and graphs.",
+      "imageUrl": "https://picsum.photos/seed/econ-vibrant/600/400",
+      "imageHint": "hyperrealistic data city"
     },
     {
-      "id": "market-future-work",
-      "description": "Photorealistic 3D render of an empty modern office with holographic displays",
-      "imageUrl": "https://picsum.photos/seed/work-realistic/600/400",
-      "imageHint": "3d futuristic office"
+      "id": "market-tech",
+      "description": "Hyper-realistic render of a quantum computer's core, with intricate, glowing cryogenic components and vibrant light trails.",
+      "imageUrl": "https://picsum.photos/seed/tech-vibrant/600/400",
+      "imageHint": "hyperrealistic quantum computer"
     },
     {
-      "id": "testimonial-9",
-      "description": "Photorealistic portrait of a young man with glasses, looking thoughtful",
-      "imageUrl": "https://picsum.photos/seed/person9/100/100",
-      "imageHint": "realistic portrait"
+      "id": "testimonial-13",
+      "description": "Hyper-realistic, expressive portrait of an Asian man with glasses in a modern office, with dynamic, vibrant lighting.",
+      "imageUrl": "https://picsum.photos/seed/person13/100/100",
+      "imageHint": "hyperrealistic portrait man"
     },
     {
-      "id": "testimonial-10",
-      "description": "Photorealistic portrait of a woman in a lab coat, with a confident expression",
-      "imageUrl": "https://picsum.photos/seed/person10/100/100",
-      "imageHint": "realistic scientist"
+      "id": "testimonial-14",
+      "description": "Hyper-realistic, expressive portrait of a black woman with a creative hairstyle, with warm, vibrant studio lighting.",
+      "imageUrl": "https://picsum.photos/seed/person14/100/100",
+      "imageHint": "hyperrealistic portrait woman"
     },
     {
-      "id": "testimonial-11",
-      "description": "Photorealistic portrait of a woman with a hard hat, smiling",
-      "imageUrl": "https://picsum.photos/seed/person11/100/100",
-      "imageHint": "realistic engineer"
+      "id": "testimonial-15",
+      "description": "Hyper-realistic, expressive portrait of an Indian woman in a professional setting, with soft, natural lighting.",
+      "imageUrl": "https://picsum.photos/seed/person15/100/100",
+      "imageHint": "hyperrealistic scientist portrait"
     },
     {
-      "id": "testimonial-12",
-      "description": "Photorealistic portrait of a young woman with a creative haircut",
-      "imageUrl": "https://picsum.photos/seed/person12/100/100",
-      "imageHint": "realistic person"
+      "id": "testimonial-16",
+      "description": "Hyper-realistic, expressive portrait of a white man with a beard, looking thoughtfully into the distance with dramatic lighting.",
+      "imageUrl": "https://picsum.photos/seed/person16/100/100",
+      "imageHint": "hyperrealistic tech futurist"
     },
     {
-      "id": "about-team",
-      "description": "Photorealistic image of a diverse group of professionals in a futuristic office, looking at a holographic projection",
-      "imageUrl": "https://picsum.photos/seed/team2/600/400",
-      "imageHint": "realistic team meeting"
+      "id": "about-hyperrealistic",
+      "description": "Hyper-realistic image of a diverse team in a futuristic office collaborating around a vibrant, glowing 3D holographic model of a city.",
+      "imageUrl": "https://picsum.photos/seed/team-vibrant/600/400",
+      "imageHint": "hyperrealistic team hologram"
     },
     {
-      "id": "portfolio-user",
-      "description": "Hyper-realistic 3D avatar of a person with neutral expression",
-      "imageUrl": "https://picsum.photos/seed/user-avatar2/100/100",
-      "imageHint": "realistic avatar"
+      "id": "portfolio-user-hyperrealistic",
+      "description": "Hyper-realistic, detailed 3D avatar of a person with lifelike skin texture and hair, and expressive eyes with a neutral expression.",
+      "imageUrl": "https://picsum.photos/seed/user-vibrant/100/100",
+      "imageHint": "hyperrealistic 3d avatar"
     }
   ]
 }

@@ -2,90 +2,86 @@ import { MarketCategory, Testimonial, FaqItem, Portfolio } from './types';
 
 export const marketCategories: MarketCategory[] = [
   {
-    id: 'space-exploration',
-    title: 'Space Exploration',
-    description: 'Trade on rocket launch successes, planetary discoveries, and the future of space tourism.',
-    imageId: 'market-space',
+    id: 'market-geopolitics',
+    title: 'Geopolitical Futures',
+    description: 'Trade on election outcomes, international treaties, and shifts in global power dynamics.',
+    imageId: 'market-geopolitics',
   },
   {
-    id: 'biotech',
-    title: 'Biotech Breakthroughs',
-    description: 'Predict the success of new medical treatments, gene editing advancements, and pharmaceutical trials.',
-    imageId: 'market-biotech',
+    id: 'market-entertainment',
+    title: 'Entertainment & Culture',
+    description: 'Predict box office hits, music award winners, and viral social media trends.',
+    imageId: 'market-entertainment',
   },
   {
-    id: 'ai-robotics',
-    title: 'AI & Robotics',
-    description: 'Forecast the next big AI model release, milestones in robotics, and the adoption of autonomous systems.',
-    imageId: 'market-ai',
+    id: 'market-environment',
+    title: 'Climate & Environment',
+    description: 'Forecast carbon emission levels, adoption rates of green technology, and the impact of climate policies.',
+    imageId: 'market-environment',
   },
   {
-    id: 'supply-chain',
-    title: 'Global Supply Chains',
-    description: 'Trade on shipping port volumes, manufacturing outputs, and the resilience of global trade routes.',
-    imageId: 'market-supplychain',
+    id: 'market-science',
+    title: 'Scientific Discovery',
+    description: 'Bet on major breakthroughs in physics, medicine, and space exploration.',
+    imageId: 'market-science',
   },
   {
-    id: 'renewables',
-    title: 'Renewable Energy',
-    description: 'Bet on the market share of solar vs. wind, battery technology breakthroughs, and carbon pricing.',
-    imageId: 'market-renewables',
+    id: 'market-economy',
+    title: 'Economic Indicators',
+    description: 'Trade on future interest rates, inflation reports, and GDP growth forecasts from major economies.',
+    imageId: 'market-economy',
   },
   {
-    id: 'future-of-work',
-    title: 'The Future of Work',
-    description: 'Predict trends in remote work adoption, the impact of automation on jobs, and corporate real estate values.',
-    imageId: 'market-future-work',
+    id: 'market-tech',
+    title: 'Technology & Innovation',
+    description: 'Predict the next disruptive technology, from quantum computing milestones to AI advancements.',
+    imageId: 'market-tech',
   },
 ];
 
 export const testimonials: Testimonial[] = [
   {
-    name: 'Alexei V.',
-    handle: 'Astrophysics PhD',
-    quote: "The space exploration markets are incredibly well-researched. It's thrilling to apply my domain knowledge to predict launch outcomes. The platform is clean and responsive.",
-    imageId: 'testimonial-9',
+    name: 'Jian L.',
+    handle: 'Macro Hedge Fund Analyst',
+    quote: "The economic indicator markets are a phenomenal tool for gauging real-time sentiment. It's become an essential part of my daily analysis toolkit.",
+    imageId: 'testimonial-13',
   },
   {
-    name: 'Dr. Lena Hanson',
-    handle: 'Biotech Investor',
-    quote: "Myriad provides unique alpha. The biotech markets often front-run public market sentiment, giving a real edge to those who do their homework.",
-    imageId: 'testimonial-10',
+    name: 'Isabelle R.',
+    handle: 'Film Producer',
+    quote: "I love the entertainment markets! It's a fun, engaging way to see what people are truly excited about. I've even used it to gut-check some of my own projects.",
+    imageId: 'testimonial-14',
   },
   {
-    name: 'Samira Jones',
-    handle: 'Logistics Manager',
-    quote: "I manage supply chains for a living. Being able to trade on port traffic and commodity futures is both fun and professionally insightful. Highly recommend.",
-    imageId: 'testimonial-11',
+    name: 'Dr. Anya Sharma',
+    handle: 'Climate Scientist',
+    quote: "Myriad provides a fascinating look into public and expert perception of climate change progress. The data is surprisingly robust and often sparks new ideas for my own research.",
+    imageId: 'testimonial-15',
   },
   {
-    name: 'Chloe Davis',
-    handle: 'AI Researcher',
-    quote: "This is the smartest way to track sentiment around AI development. The discussions in the market comments are often as valuable as the price action itself.",
-    imageId: 'testimonial-12',
+    name: 'Marcus Cole',
+    handle: 'Tech Futurist',
+    quote: "This platform is the closest thing we have to a crystal ball for technological trends. The quality of discussion and the accuracy of the markets are top-notch.",
+    imageId: 'testimonial-16',
   },
 ];
 
 export const faqData: FaqItem[] = [
   {
+    question: "How do you ensure market integrity and prevent manipulation?",
+    answer: "We employ a multi-layered approach, including algorithmic monitoring for unusual trading patterns, volume-based position limits, and a reputation system for traders. Our resolution process is transparent and based on pre-determined, unimpeachable sources."
+  },
+  {
+    question: "Can I create my own prediction market?",
+    answer: "We are currently testing a user-generated markets feature with a select group of high-reputation users. We plan to roll this out to the wider community in the future, with strict guidelines to ensure market quality and resolvability."
+  },
+  {
+    question: "What is the 'wisdom of the crowd' and how does it apply here?",
+    answer: "The 'wisdom of the crowd' is the idea that the average prediction from a large, diverse group of people is often more accurate than that of any individual expert. Our platform harnesses this by aggregating the forecasts of thousands of users into a single, real-time probability."
+  },
+  {
     question: "What are 'Points' markets vs 'USD₮' markets?",
     answer: "Points markets use a non-monetary currency for you to practice and compete on leaderboards without financial risk. USD₮ (Tether) markets are real-money markets where your profits and losses have tangible value."
-  },
-  {
-    question: "How do you handle market resolution?",
-    answer: "Each market has a specific, objective resolution source defined at its creation (e.g., a report from a specific government agency, a live event outcome). Our resolution committee verifies the outcome against this source. The process is transparent and auditable."
-  },
-  {
-    question: "What's the difference between buying 'Yes' and selling 'No'?",
-    answer: "Functionally, they are similar but not identical. Buying 'Yes' means you profit if the outcome is Yes. Selling 'No' means you are taking the other side of a 'No' bet, which also profits if the outcome is 'Yes'. The prices may differ slightly based on order book depth."
-  },
-  {
-    question: "Are my funds secure?",
-    answer: "Yes. User funds in USD₮ markets are held in segregated, multi-signature cold storage wallets. We partner with leading digital asset custodians to ensure the highest level of security."
-  },
-  {
-    question: "What is a 'Market Maker'?",
-    answer: "A Market Maker is a user who provides liquidity to a market by placing both buy and sell orders, hoping to profit from the spread. This should make it easier for other traders to get their orders filled instantly. We offer fee rebates for high-volume market makers."
   },
   {
     question: "How are fees calculated?",
@@ -94,68 +90,68 @@ export const faqData: FaqItem[] = [
 ];
 
 export const userPortfolio: Portfolio = {
-  totalValue: 31050.25,
-  totalPnl: 8050.25,
-  pnlPercentage: 35.0,
+  totalValue: 42150.75,
+  totalPnl: 12150.75,
+  pnlPercentage: 40.5,
   openPositions: [
     {
       id: 'p1',
-      event: "Will SpaceX's Starship complete an orbital flight by end of Q4?",
+      event: "Will the US Federal Reserve cut interest rates in the next meeting?",
       outcome: 'Yes',
-      shares: 1000,
-      entryPrice: 0.60,
-      currentPrice: 0.75,
-      value: 750,
-      pnl: 150,
+      shares: 1500,
+      entryPrice: 0.30,
+      currentPrice: 0.45,
+      value: 675,
+      pnl: 225,
     },
     {
       id: 'p2',
-      event: 'Will a CRISPR-based therapy for Sickle Cell Anemia get FDA approval this year?',
+      event: "Will 'Dune: Part Three' gross over $1 billion worldwide?",
       outcome: 'Yes',
-      shares: 500,
-      entryPrice: 0.40,
-      currentPrice: 0.32,
-      value: 160,
-      pnl: -40,
+      shares: 1000,
+      entryPrice: 0.70,
+      currentPrice: 0.82,
+      value: 820,
+      pnl: 120,
     },
     {
       id: 'p3',
-      event: 'Will Port of Shanghai container throughput exceed 4M TEU in July?',
+      event: 'Will global carbon emissions from energy production decrease year-over-year?',
       outcome: 'No',
       shares: 2000,
-      entryPrice: 0.70,
-      currentPrice: 0.85,
-      value: 1700,
-      pnl: 300,
+      entryPrice: 0.65,
+      currentPrice: 0.55,
+      value: 1100,
+      pnl: -200,
     },
   ],
   tradeHistory: [
     {
       id: 't4',
-      event: "Will SpaceX's Starship complete an orbital flight by end of Q4?",
+      event: "Will the US Federal Reserve cut interest rates in the next meeting?",
       type: 'Buy',
       outcome: 'Yes',
-      shares: 1000,
-      price: 0.60,
-      date: '2024-06-15',
+      shares: 1500,
+      price: 0.30,
+      date: '2024-07-01',
     },
     {
       id: 't5',
-      event: 'Will Ethereum transaction fees fall below an average of $1 in Q3?',
-      type: 'Sell',
-      outcome: 'No',
-      shares: 500,
-      price: 0.25,
-      date: '2024-06-10',
+      event: "Will 'Dune: Part Three' gross over $1 billion worldwide?",
+      type: 'Buy',
+      outcome: 'Yes',
+      shares: 1000,
+      price: 0.70,
+      date: '2024-06-28',
     },
      {
       id: 't6',
-      event: 'Will a CRISPR-based therapy for Sickle Cell Anemia get FDA approval this year?',
-      type: 'Buy',
-      outcome: 'Yes',
-      shares: 500,
-      price: 0.40,
-      date: '2024-06-05',
+      event: 'Will global carbon emissions from energy production decrease year-over-year?',
+      type: 'Sell',
+      outcome: 'No',
+      shares: 2000,
+      price: 0.65,
+      date: '2024-06-25',
     },
   ],
 };
