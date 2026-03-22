@@ -13,10 +13,10 @@
       "imageHint": "futuristic spacecraft nebula"
     },
     {
-      "id": "market-ai-consciousness",
-      "description": "A hyper-realistic 3D render of a glowing, crystalline neural network. The texture is intricate and semi-transparent, with pulsating light flowing through its pathways, creating an immersive sense of a living, thinking machine.",
-      "imageUrl": "https://picsum.photos/seed/ai-vibrant/600/400",
-      "imageHint": "crystalline neural network"
+      "id": "market-geopolitics",
+      "description": "A hyper-realistic 3D render of a glowing, translucent globe showing intricate networks of city lights and flight paths. The lighting is dramatic, creating a sense of a complex, interconnected world system.",
+      "imageUrl": "https://picsum.photos/seed/geopolitics-vibrant/600/400",
+      "imageHint": "glowing globe networks"
     },
     {
       "id": "market-longevity",
@@ -61,10 +61,10 @@
       "imageHint": "vr headset portrait"
     },
     {
-      "id": "testimonial-16",
-      "description": "Hyper-realistic, expressive portrait of a female AI researcher in a server room, with racks of glowing servers creating a deep, immersive background. The lighting is cool and blue, giving a sense of high-tech intelligence.",
-      "imageUrl": "https://picsum.photos/seed/person16-v2/100/100",
-      "imageHint": "ai researcher portrait"
+      "id": "testimonial-17",
+      "description": "Hyper-realistic, expressive portrait of a male quantitative trader in front of multiple monitors displaying complex charts and data streams. The lighting is focused and intense, reflecting a sharp, analytical mind.",
+      "imageUrl": "https://picsum.photos/seed/person17-v2/100/100",
+      "imageHint": "trader portrait charts"
     },
     {
       "id": "about-hyperrealistic",

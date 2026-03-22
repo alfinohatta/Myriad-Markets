@@ -8,10 +8,10 @@ export const marketCategories: MarketCategory[] = [
     imageId: 'market-space-exploration',
   },
   {
-    id: 'market-ai-consciousness',
-    title: 'AI & Consciousness',
-    description: 'Trade on the frontiers of artificial intelligence, including the development of AGI and passing the Turing Test.',
-    imageId: 'market-ai-consciousness',
+    id: 'market-geopolitics',
+    title: 'Geopolitical Events',
+    description: 'Forecast the outcomes of major international elections, treaty negotiations, and shifts in global power dynamics.',
+    imageId: 'market-geopolitics',
   },
   {
     id: 'market-longevity',
@@ -59,10 +59,10 @@ export const testimonials: Testimonial[] = [
     imageId: 'testimonial-15',
   },
   {
-    name: 'Elena Petrova',
-    handle: 'AGI Safety Researcher',
-    quote: 'The discussions and odds on the AI markets are a fascinating and sometimes sobering look at the trajectory of artificial intelligence. A crucial resource.',
-    imageId: 'testimonial-16',
+    name: 'Marcus Vance',
+    handle: 'Quantitative Trader',
+    quote: "Myriad provides liquidity and tight spreads on markets you won't find anywhere else. The API is robust and the data is clean, making it a powerful tool for any quant.",
+    imageId: 'testimonial-17',
   },
 ];
 
@@ -106,7 +106,7 @@ export const userPortfolio: Portfolio = {
     },
     {
       id: 'p2',
-      event: "Will a general AI pass a rigorous, public Turing Test by 2030?",
+      event: "Will the winner of the next US Presidential Election be from the Republican party?",
       outcome: 'Yes',
       shares: 10000,
       entryPrice: 0.50,
@@ -137,7 +137,7 @@ export const userPortfolio: Portfolio = {
     },
     {
       id: 't5',
-      event: "Will a general AI pass a rigorous, public Turing Test by 2030?",
+      event: "Will the winner of the next US Presidential Election be from the Republican party?",
       type: 'Buy',
       outcome: 'Yes',
       shares: 10000,
