@@ -9,7 +9,7 @@ import {
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { PlaceHolderImages, type ImagePlaceholder } from "@/lib/placeholder-images";
-import { MarketCategory, Testimonial, faqData, marketCategories, testimonials } from "@/lib/placeholder-data";
+import { MarketCategory, Testimonial, faqData, marketCategories, testimonials, Partner, partners } from "@/lib/placeholder-data";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { CheckCircle, ChevronRight, TrendingUp } from "lucide-react";
 
@@ -272,6 +272,79 @@ function TestimonialsSection() {
   );
 }
 
+function PartnersSection() {
+  const backgroundImage = PlaceHolderImages.find(p => p.id === 'section-background-texture');
+
+  return (
+    <section id="partners" className="relative py-16 md:py-24">
+      {backgroundImage && (
+            <Image
+            src={backgroundImage.imageUrl}
+            alt={backgroundImage.description}
+            fill
+            className="object-cover"
+            data-ai-hint={backgroundImage.imageHint}
+            />
+        )}
+      <div className="absolute inset-0 bg-background/90" />
+      <div className="relative container">
+        <div className="text-center max-w-3xl mx-auto">
+          <h2 className="font-headline text-3xl md:text-4xl font-bold">
+            Driving the Future, Together
+          </h2>
+          <p className="mt-4 text-foreground/80">
+            We collaborate with industry leaders, data providers, and academic institutions to push the boundaries of predictive technology and create a more transparent future.
+          </p>
+        </div>
+
+        <div className="relative mt-16 flex flex-col gap-8 overflow-hidden [mask-image:linear-gradient(to_right,transparent_0%,black_10%,black_90%,transparent_100%)]">
+          {/* Lane 1 */}
+          <div className="flex w-max animate-scroll-ltr space-x-20">
+            {[...partners, ...partners].map((partner, index) => {
+              const image = PlaceHolderImages.find(p => p.id === partner.imageId);
+              return (
+                <div key={`${partner.id}-ltr-${index}`} className="flex-shrink-0" title={partner.name}>
+                  {image && (
+                    <Image
+                      src={image.imageUrl}
+                      alt={partner.name}
+                      width={158}
+                      height={48}
+                      className="h-10 w-auto object-contain filter grayscale transition-all duration-300 hover:grayscale-0 opacity-70 hover:opacity-100"
+                      data-ai-hint={image.imageHint}
+                    />
+                  )}
+                </div>
+              );
+            })}
+          </div>
+          {/* Lane 2 */}
+          <div className="flex w-max animate-scroll-rtl space-x-20">
+            {[...partners, ...partners].reverse().map((partner, index) => {
+              const image = PlaceHolderImages.find(p => p.id === partner.imageId);
+              return (
+                <div key={`${partner.id}-rtl-${index}`} className="flex-shrink-0" title={partner.name}>
+                  {image && (
+                    <Image
+                      src={image.imageUrl}
+                      alt={partner.name}
+                      width={158}
+                      height={48}
+                      className="h-10 w-auto object-contain filter grayscale transition-all duration-300 hover:grayscale-0 opacity-70 hover:opacity-100"
+                      data-ai-hint={image.imageHint}
+                    />
+                  )}
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+
 function FaqSection() {
   return (
     <section id="faq" className="py-16 md:py-24">
@@ -309,6 +382,7 @@ export default function Home() {
       <AboutSection />
       <PricingSection />
       <TestimonialsSection />
+      <PartnersSection />
       <FaqSection />
     </>
   );

@@ -83,6 +83,54 @@
       "description": "An abstract, hyper-realistic 3D render of flowing, iridescent fabric with complex light refractions and a deep, immersive sense of depth. The colors are a vibrant blend of electric blue and magenta, with glowing highlights.",
       "imageUrl": "https://picsum.photos/seed/section-bg-vibrant/1920/1080",
       "imageHint": "abstract iridescent fabric"
+    },
+    {
+      "id": "partner-logo-1",
+      "description": "Abstract geometric logo for a partner company.",
+      "imageUrl": "https://picsum.photos/seed/p-logo1/200/80",
+      "imageHint": "abstract logo geometric"
+    },
+    {
+      "id": "partner-logo-2",
+      "description": "Abstract fluid logo for a partner company.",
+      "imageUrl": "https://picsum.photos/seed/p-logo2/200/80",
+      "imageHint": "abstract logo fluid"
+    },
+    {
+      "id": "partner-logo-3",
+      "description": "Minimalist wordmark logo for a partner company.",
+      "imageUrl": "https://picsum.photos/seed/p-logo3/200/80",
+      "imageHint": "minimalist logo wordmark"
+    },
+    {
+      "id": "partner-logo-4",
+      "description": "Tech-inspired circuit logo for a partner company.",
+      "imageUrl": "https://picsum.photos/seed/p-logo4/200/80",
+      "imageHint": "tech logo circuit"
+    },
+    {
+      "id": "partner-logo-5",
+      "description": "Nature-inspired leaf logo for a partner company.",
+      "imageUrl": "https://picsum.photos/seed/p-logo5/200/80",
+      "imageHint": "nature logo leaf"
+    },
+    {
+      "id": "partner-logo-6",
+      "description": "Architectural block logo for a partner company.",
+      "imageUrl": "https://picsum.photos/seed/p-logo6/200/80",
+      "imageHint": "architectural logo block"
+    },
+    {
+      "id": "partner-logo-7",
+      "description": "Soundwave style logo for a partner company.",
+      "imageUrl": "https://picsum.photos/seed/p-logo7/200/80",
+      "imageHint": "soundwave logo audio"
+    },
+    {
+      "id": "partner-logo-8",
+      "description": "Origami-style folded logo for a partner company.",
+      "imageUrl": "https://picsum.photos/seed/p-logo8/200/80",
+      "imageHint": "origami logo folded"
     }
   ]
 }

@@ -1,4 +1,4 @@
-import { MarketCategory, Testimonial, FaqItem, Portfolio } from './types';
+import { MarketCategory, Testimonial, FaqItem, Portfolio, Partner } from './types';
 
 export const marketCategories: MarketCategory[] = [
   {
@@ -155,3 +155,14 @@ export const userPortfolio: Portfolio = {
     },
   ],
 };
+
+export const partners: Partner[] = [
+  { id: 'p1', name: 'QuantumLeap', imageId: 'partner-logo-1' },
+  { id: 'p2', name: 'Nexus AI', imageId: 'partner-logo-2' },
+  { id: 'p3', name: 'Synthverse', imageId: 'partner-logo-3' },
+  { id: 'p4', name: 'Geodata Inc.', imageId: 'partner-logo-4' },
+  { id: 'p5', name: 'BioGen', imageId: 'partner-logo-5' },
+  { id: 'p6', name: 'Evolve Markets', imageId: 'partner-logo-6' },
+  { id: 'p7', name: 'Oracle DAO', imageId: 'partner-logo-7' },
+  { id: 'p8', name: 'Momentum Labs', imageId: 'partner-logo-8' },
+];

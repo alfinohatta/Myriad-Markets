@@ -65,3 +65,9 @@ export type Portfolio = {
   openPositions: Position[];
   tradeHistory: Trade[];
 };
+
+export type Partner = {
+  id: string;
+  name: string;
+  imageId: string;
+};
