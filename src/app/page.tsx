@@ -297,9 +297,9 @@ function PartnersSection() {
           </p>
         </div>
 
-        <div className="relative mt-16 flex flex-col gap-8 overflow-hidden [mask-image:linear-gradient(to_right,transparent_0%,black_10%,black_90%,transparent_100%)]">
+        <div className="relative mt-12 md:mt-16 flex flex-col gap-6 md:gap-8 overflow-hidden [mask-image:linear-gradient(to_right,transparent_0%,black_10%,black_90%,transparent_100%)]">
           {/* Lane 1 */}
-          <div className="flex w-max animate-scroll-ltr space-x-20">
+          <div className="flex w-max animate-scroll-ltr space-x-16 md:space-x-20">
             {[...partners, ...partners].map((partner, index) => {
               const image = PlaceHolderImages.find(p => p.id === partner.imageId);
               return (
@@ -310,7 +310,7 @@ function PartnersSection() {
                       alt={partner.name}
                       width={158}
                       height={48}
-                      className="h-10 w-auto object-contain filter grayscale transition-all duration-300 hover:grayscale-0 opacity-70 hover:opacity-100"
+                      className="h-8 md:h-10 w-auto object-contain filter grayscale transition-all duration-300 hover:grayscale-0 opacity-70 hover:opacity-100"
                       data-ai-hint={image.imageHint}
                     />
                   )}
@@ -319,7 +319,7 @@ function PartnersSection() {
             })}
           </div>
           {/* Lane 2 */}
-          <div className="flex w-max animate-scroll-rtl space-x-20">
+          <div className="flex w-max animate-scroll-rtl space-x-16 md:space-x-20">
             {[...partners, ...partners].reverse().map((partner, index) => {
               const image = PlaceHolderImages.find(p => p.id === partner.imageId);
               return (
@@ -330,7 +330,7 @@ function PartnersSection() {
                       alt={partner.name}
                       width={158}
                       height={48}
-                      className="h-10 w-auto object-contain filter grayscale transition-all duration-300 hover:grayscale-0 opacity-70 hover:opacity-100"
+                      className="h-8 md:h-10 w-auto object-contain filter grayscale transition-all duration-300 hover:grayscale-0 opacity-70 hover:opacity-100"
                       data-ai-hint={image.imageHint}
                     />
                   )}
