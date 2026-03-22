@@ -7,64 +7,64 @@
       "imageHint": "3d abstract"
     },
     {
-      "id": "market-crypto",
-      "description": "3D rendering of cryptocurrency coins and financial charts",
-      "imageUrl": "https://picsum.photos/seed/crypto1/600/400",
-      "imageHint": "3d crypto finance"
+      "id": "market-economics",
+      "description": "3D rendering of financial charts and bull/bear market symbols",
+      "imageUrl": "https://picsum.photos/seed/economics2/600/400",
+      "imageHint": "3d finance chart"
     },
     {
-      "id": "market-sports",
-      "description": "3D rendering of a futuristic sports arena",
-      "imageUrl": "https://picsum.photos/seed/sports1/600/400",
-      "imageHint": "3d sports"
+      "id": "market-tech",
+      "description": "3D rendering of a futuristic cityscape with flying vehicles",
+      "imageUrl": "https://picsum.photos/seed/tech2/600/400",
+      "imageHint": "3d abstract technology"
     },
     {
-      "id": "market-politics",
-      "description": "3D rendering of a stylized capitol building",
-      "imageUrl": "https://picsum.photos/seed/politics1/600/400",
-      "imageHint": "3d politics"
+      "id": "market-environment",
+      "description": "3D rendering of a green planet with wind turbines",
+      "imageUrl": "https://picsum.photos/seed/env2/600/400",
+      "imageHint": "3d earth nature"
     },
     {
-      "id": "market-science",
-      "description": "3D rendering of glowing atoms and scientific structures",
-      "imageUrl": "https://picsum.photos/seed/economy1/600/400",
-      "imageHint": "3d science technology"
+      "id": "market-boxoffice",
+      "description": "3D rendering of a movie clapperboard and film reel",
+      "imageUrl": "https://picsum.photos/seed/boxoffice2/600/400",
+      "imageHint": "3d cinema film"
     },
     {
-      "id": "market-entertainment",
-      "description": "3D rendering of a film reel and popcorn",
-      "imageUrl": "https://picsum.photos/seed/gaming1/600/400",
-      "imageHint": "3d movie entertainment"
+      "id": "market-geopolitics",
+      "description": "3D rendering of a globe with highlighted countries",
+      "imageUrl": "https://picsum.photos/seed/geopolitics2/600/400",
+      "imageHint": "3d globe politics"
     },
     {
-      "id": "market-culture",
-      "description": "3D rendering of abstract cultural symbols and art",
-      "imageUrl": "https://picsum.photos/seed/culture1/600/400",
-      "imageHint": "3d art culture"
+      "id": "market-celebrity",
+      "description": "3D rendering of a microphone on a stage",
+      "imageUrl": "https://picsum.photos/seed/celeb2/600/400",
+      "imageHint": "3d abstract fashion"
     },
     {
-      "id": "testimonial-1",
+      "id": "testimonial-5",
+      "description": "Portrait of a person wearing glasses",
+      "imageUrl": "https://picsum.photos/seed/person5/100/100",
+      "imageHint": "person glasses"
+    },
+    {
+      "id": "testimonial-6",
+      "description": "Portrait of a person in a business suit",
+      "imageUrl": "https://picsum.photos/seed/person6/100/100",
+      "imageHint": "person suit"
+    },
+    {
+      "id": "testimonial-7",
+      "description": "Portrait of a person wearing headphones",
+      "imageUrl": "https://picsum.photos/seed/person7/100/100",
+      "imageHint": "person headphones"
+    },
+    {
+      "id": "testimonial-8",
       "description": "Portrait of a smiling person",
-      "imageUrl": "https://picsum.photos/seed/person1/100/100",
-      "imageHint": "person portrait"
-    },
-    {
-      "id": "testimonial-2",
-      "description": "Portrait of a person looking thoughtful",
-      "imageUrl": "https://picsum.photos/seed/person2/100/100",
-      "imageHint": "person portrait"
-    },
-    {
-      "id": "testimonial-3",
-      "description": "Portrait of a person at a desk",
-      "imageUrl": "https://picsum.photos/seed/person3/100/100",
-      "imageHint": "person desk"
-    },
-    {
-      "id": "testimonial-4",
-      "description": "Portrait of a person outdoors",
-      "imageUrl": "https://picsum.photos/seed/person4/100/100",
-      "imageHint": "person outdoors"
+      "imageUrl": "https://picsum.photos/seed/person8/100/100",
+      "imageHint": "person smiling"
     },
     {
       "id": "about-team",
