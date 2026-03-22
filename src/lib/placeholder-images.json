@@ -1,3 +1,76 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-3d-abstract",
+      "description": "Abstract 3D geometric shapes in a bright, modern environment",
+      "imageUrl": "https://picsum.photos/seed/hero-myriad/1920/1080",
+      "imageHint": "3d abstract"
+    },
+    {
+      "id": "market-crypto",
+      "description": "3D rendering of cryptocurrency coins",
+      "imageUrl": "https://picsum.photos/seed/crypto1/600/400",
+      "imageHint": "3d crypto"
+    },
+    {
+      "id": "market-sports",
+      "description": "3D rendering of a futuristic sports arena",
+      "imageUrl": "https://picsum.photos/seed/sports1/600/400",
+      "imageHint": "3d sports"
+    },
+    {
+      "id": "market-politics",
+      "description": "3D rendering of a stylized capitol building",
+      "imageUrl": "https://picsum.photos/seed/politics1/600/400",
+      "imageHint": "3d politics"
+    },
+    {
+      "id": "market-economy",
+      "description": "3D rendering of glowing stock market charts and graphs",
+      "imageUrl": "https://picsum.photos/seed/economy1/600/400",
+      "imageHint": "3d chart"
+    },
+    {
+      "id": "market-gaming",
+      "description": "3D rendering of a futuristic video game character",
+      "imageUrl": "https://picsum.photos/seed/gaming1/600/400",
+      "imageHint": "3d character"
+    },
+    {
+      "id": "market-culture",
+      "description": "3D rendering of abstract cultural symbols",
+      "imageUrl": "https://picsum.photos/seed/culture1/600/400",
+      "imageHint": "3d art"
+    },
+    {
+      "id": "testimonial-1",
+      "description": "Portrait of a smiling person",
+      "imageUrl": "https://picsum.photos/seed/person1/100/100",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "testimonial-2",
+      "description": "Portrait of a person looking thoughtful",
+      "imageUrl": "https://picsum.photos/seed/person2/100/100",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "testimonial-3",
+      "description": "Portrait of a person at a desk",
+      "imageUrl": "https://picsum.photos/seed/person3/100/100",
+      "imageHint": "person desk"
+    },
+    {
+      "id": "about-team",
+      "description": "A diverse group of people collaborating in a modern office",
+      "imageUrl": "https://picsum.photos/seed/team1/600/400",
+      "imageHint": "team collaboration"
+    },
+    {
+      "id": "portfolio-user",
+      "description": "Avatar for a user portfolio",
+      "imageUrl": "https://picsum.photos/seed/user-avatar/100/100",
+      "imageHint": "user avatar"
+    }
+  ]
 }
