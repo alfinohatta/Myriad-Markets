@@ -30,11 +30,11 @@ function HeroSection() {
       <div className="absolute inset-0 bg-gradient-to-t from-background/80 via-background/20 to-transparent" />
       <div className="relative z-10 flex flex-col items-center justify-center h-full text-center p-4">
         <h1 className="font-headline text-4xl md:text-6xl lg:text-7xl font-bold tracking-tighter !leading-tight">
-          Trade the Future. Today.
+          The Stock Market of Everything
         </h1>
         <p className="mt-4 max-w-2xl text-lg md:text-xl text-foreground/80">
-          Myriad is a prediction markets platform where users trade on the
-          outcomes of future events across crypto, sports, politics, and more.
+          From election outcomes to box office hits, trade on what you know.
+          Myriad is a global prediction market where you can profit from your forecasts.
         </p>
         <div className="mt-8 flex flex-wrap justify-center gap-4">
           <Button asChild size="lg" className="font-bold">
@@ -58,8 +58,7 @@ function MarketsSection() {
             Active Prediction Markets
           </h2>
           <p className="mt-4 max-w-2xl mx-auto text-foreground/80">
-            Buy and sell predictions on events shaping the world. Odds are
-            powered by collective trading.
+            The world is full of questions. Find one you can answer and place your bet on the future.
           </p>
         </div>
         <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
@@ -105,22 +104,28 @@ function AboutSection() {
       <div className="container grid md:grid-cols-2 gap-12 items-center">
         <div className="order-2 md:order-1">
           <h2 className="font-headline text-3xl md:text-4xl font-bold">
-            What is Myriad Markets?
+            The Power of Collective Insight
           </h2>
           <p className="mt-4 text-foreground/80">
-            Myriad transforms forecasting into a tradable, social experience. Our platform lets you buy and sell predictions on future events, with market odds shaped by collective trading activity. We provide a dynamic way to stay informed and potentially profit from your insights.
+            Myriad is more than a platform; it's a global intelligence network. We transform expertise and opinion into tradable insights. By buying and selling shares in the outcomes of events, our users collectively generate real-time forecasts on everything from technological breakthroughs to political shifts.
           </p>
           <ul className="mt-6 space-y-4">
             <li className="flex items-start">
               <CheckCircle className="h-6 w-6 text-primary mr-3 mt-1 shrink-0" />
               <span>
-                <strong className="font-semibold">Trade on Real-World Events:</strong> From crypto prices to election outcomes, find markets that matter to you.
+                <strong className="font-semibold">Diverse Markets:</strong> Trade on hundreds of topics you're passionate about, from global politics to local sports.
               </span>
             </li>
             <li className="flex items-start">
               <CheckCircle className="h-6 w-6 text-primary mr-3 mt-1 shrink-0" />
               <span>
-                <strong className="font-semibold">Live Odds:</strong> Market prices reflect the crowd's wisdom, updating in real-time.
+                <strong className="font-semibold">Dynamic Odds:</strong> Prices aren't set by us; they're set by you. Watch the crowd's wisdom evolve in real-time.
+              </span>
+            </li>
+            <li className="flex items-start">
+              <CheckCircle className="h-6 w-6 text-primary mr-3 mt-1 shrink-0" />
+              <span>
+                <strong className="font-semibold">Low & Transparent Fees:</strong> We only succeed when you do. We charge a small fee on profits, not trades, ensuring our incentives are aligned with yours.
               </span>
             </li>
           </ul>
@@ -151,7 +156,7 @@ function PricingSection() {
             Simple, Transparent Pricing
           </h2>
           <p className="mt-4 max-w-2xl mx-auto text-foreground/80">
-            Focus on your predictions. We keep fees low and straightforward.
+            Focus on your predictions. We keep fees low and straightforward so you can trade with confidence.
           </p>
         </div>
         <div className="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -161,13 +166,13 @@ function PricingSection() {
             </CardHeader>
             <CardContent>
               <p className="text-4xl font-bold font-headline">Free</p>
-              <p className="mt-2 text-foreground/70">Practice and learn without risk.</p>
+              <p className="mt-2 text-foreground/70">Hone your forecasting skills and learn the dynamics of prediction markets—all without any financial risk.</p>
               <ul className="mt-6 space-y-3">
                 <li className="flex items-center"><CheckCircle className="h-5 w-5 mr-2 text-primary" /> Unlimited Trading</li>
                 <li className="flex items-center"><CheckCircle className="h-5 w-5 mr-2 text-primary" /> Compete on Leaderboards</li>
                 <li className="flex items-center"><CheckCircle className="h-5 w-5 mr-2 text-primary" /> Access to All Categories</li>
               </ul>
-              <Button className="w-full mt-6" variant="secondary" disabled>Included</Button>
+              <Button className="w-full mt-6" variant="secondary" disabled>Included in All Accounts</Button>
             </CardContent>
           </Card>
           <Card className="border-primary shadow-lg scale-105">
@@ -176,13 +181,13 @@ function PricingSection() {
             </CardHeader>
             <CardContent>
               <p className="text-4xl font-bold font-headline">2% <span className="text-lg font-normal">Fee on Winnings</span></p>
-              <p className="mt-2 text-foreground/70">Trade with real stakes.</p>
+              <p className="mt-2 text-foreground/70">Put your knowledge to the test. Trade with real value on our secure and transparent markets to earn real profits.</p>
                <ul className="mt-6 space-y-3">
                 <li className="flex items-center"><CheckCircle className="h-5 w-5 mr-2 text-primary" /> All Features from Points Markets</li>
                 <li className="flex items-center"><CheckCircle className="h-5 w-5 mr-2 text-primary" /> Real Profit/Loss</li>
                 <li className="flex items-center"><CheckCircle className="h-5 w-5 mr-2 text-primary" /> Secure Wallet Integration</li>
               </ul>
-              <Button className="w-full mt-6">Get Started</Button>
+              <Button className="w-full mt-6">Start Trading Now</Button>
             </CardContent>
           </Card>
           <Card>
@@ -191,11 +196,11 @@ function PricingSection() {
             </CardHeader>
             <CardContent>
               <p className="text-4xl font-bold font-headline">Custom</p>
-              <p className="mt-2 text-foreground/70">For algorithmic traders and developers.</p>
+              <p className="mt-2 text-foreground/70">Build, automate, and integrate. Get programmatic access to our market data and trading engine.</p>
                <ul className="mt-6 space-y-3">
                 <li className="flex items-center"><CheckCircle className="h-5 w-5 mr-2 text-primary" /> REST & WebSocket APIs</li>
                 <li className="flex items-center"><CheckCircle className="h-5 w-5 mr-2 text-primary" /> High Rate Limits</li>
-                <li className="flex items-center"><CheckCircle className="h-5 w-5 mr-2 text-primary" /> Dedicated Support</li>
+                <li className="flex items-center"><CheckCircle className="h-5 w-5 mr-2 text-primary" /> Dedicated Support for Pro Traders</li>
               </ul>
               <Button className="w-full mt-6" variant="outline">Contact Sales</Button>
             </CardContent>

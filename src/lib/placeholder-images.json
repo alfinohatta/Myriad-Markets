@@ -8,9 +8,9 @@
     },
     {
       "id": "market-crypto",
-      "description": "3D rendering of cryptocurrency coins",
+      "description": "3D rendering of cryptocurrency coins and financial charts",
       "imageUrl": "https://picsum.photos/seed/crypto1/600/400",
-      "imageHint": "3d crypto"
+      "imageHint": "3d crypto finance"
     },
     {
       "id": "market-sports",
@@ -25,22 +25,22 @@
       "imageHint": "3d politics"
     },
     {
-      "id": "market-economy",
-      "description": "3D rendering of glowing stock market charts and graphs",
+      "id": "market-science",
+      "description": "3D rendering of glowing atoms and scientific structures",
       "imageUrl": "https://picsum.photos/seed/economy1/600/400",
-      "imageHint": "3d chart"
+      "imageHint": "3d science technology"
     },
     {
-      "id": "market-gaming",
-      "description": "3D rendering of a futuristic video game character",
+      "id": "market-entertainment",
+      "description": "3D rendering of a film reel and popcorn",
       "imageUrl": "https://picsum.photos/seed/gaming1/600/400",
-      "imageHint": "3d character"
+      "imageHint": "3d movie entertainment"
     },
     {
       "id": "market-culture",
-      "description": "3D rendering of abstract cultural symbols",
+      "description": "3D rendering of abstract cultural symbols and art",
       "imageUrl": "https://picsum.photos/seed/culture1/600/400",
-      "imageHint": "3d art"
+      "imageHint": "3d art culture"
     },
     {
       "id": "testimonial-1",
@@ -59,6 +59,12 @@
       "description": "Portrait of a person at a desk",
       "imageUrl": "https://picsum.photos/seed/person3/100/100",
       "imageHint": "person desk"
+    },
+    {
+      "id": "testimonial-4",
+      "description": "Portrait of a person outdoors",
+      "imageUrl": "https://picsum.photos/seed/person4/100/100",
+      "imageHint": "person outdoors"
     },
     {
       "id": "about-team",
