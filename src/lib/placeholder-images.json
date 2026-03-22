@@ -2,81 +2,81 @@
   "placeholderImages": [
     {
       "id": "hero-3d-abstract",
-      "description": "Abstract 3D geometric shapes in a bright, modern environment",
-      "imageUrl": "https://picsum.photos/seed/hero-myriad/1920/1080",
-      "imageHint": "3d abstract"
+      "description": "Photorealistic 3D render of floating translucent spheres and cubes in a minimalist white void",
+      "imageUrl": "https://picsum.photos/seed/hero-realistic/1920/1080",
+      "imageHint": "photorealistic abstract"
     },
     {
-      "id": "market-economics",
-      "description": "3D rendering of financial charts and bull/bear market symbols",
-      "imageUrl": "https://picsum.photos/seed/economics2/600/400",
-      "imageHint": "3d finance chart"
+      "id": "market-space",
+      "description": "Photorealistic 3D render of a satellite orbiting Earth, with detailed continents and clouds",
+      "imageUrl": "https://picsum.photos/seed/space-realistic/600/400",
+      "imageHint": "3d satellite earth"
     },
     {
-      "id": "market-tech",
-      "description": "3D rendering of a futuristic cityscape with flying vehicles",
-      "imageUrl": "https://picsum.photos/seed/tech2/600/400",
-      "imageHint": "3d abstract technology"
+      "id": "market-biotech",
+      "description": "Photorealistic 3D render of a DNA double helix, glowing with internal light",
+      "imageUrl": "https://picsum.photos/seed/biotech-realistic/600/400",
+      "imageHint": "3d dna helix"
     },
     {
-      "id": "market-environment",
-      "description": "3D rendering of a green planet with wind turbines",
-      "imageUrl": "https://picsum.photos/seed/env2/600/400",
-      "imageHint": "3d earth nature"
+      "id": "market-ai",
+      "description": "Photorealistic 3D render of a humanoid robot's face, with intricate wiring visible",
+      "imageUrl": "https://picsum.photos/seed/ai-realistic/600/400",
+      "imageHint": "3d robot face"
     },
     {
-      "id": "market-boxoffice",
-      "description": "3D rendering of a movie clapperboard and film reel",
-      "imageUrl": "https://picsum.photos/seed/boxoffice2/600/400",
-      "imageHint": "3d cinema film"
+      "id": "market-supplychain",
+      "description": "Photorealistic 3D render of a massive container ship navigating through a calm ocean",
+      "imageUrl": "https://picsum.photos/seed/supply-realistic/600/400",
+      "imageHint": "3d cargo ship"
     },
     {
-      "id": "market-geopolitics",
-      "description": "3D rendering of a globe with highlighted countries",
-      "imageUrl": "https://picsum.photos/seed/geopolitics2/600/400",
-      "imageHint": "3d globe politics"
+      "id": "market-renewables",
+      "description": "Photorealistic 3D render of a vast field of solar panels reflecting the sun",
+      "imageUrl": "https://picsum.photos/seed/renew-realistic/600/400",
+      "imageHint": "3d solar panels"
     },
     {
-      "id": "market-celebrity",
-      "description": "3D rendering of a microphone on a stage",
-      "imageUrl": "https://picsum.photos/seed/celeb2/600/400",
-      "imageHint": "3d abstract fashion"
+      "id": "market-future-work",
+      "description": "Photorealistic 3D render of an empty modern office with holographic displays",
+      "imageUrl": "https://picsum.photos/seed/work-realistic/600/400",
+      "imageHint": "3d futuristic office"
     },
     {
-      "id": "testimonial-5",
-      "description": "Portrait of a person wearing glasses",
-      "imageUrl": "https://picsum.photos/seed/person5/100/100",
-      "imageHint": "person glasses"
+      "id": "testimonial-9",
+      "description": "Photorealistic portrait of a young man with glasses, looking thoughtful",
+      "imageUrl": "https://picsum.photos/seed/person9/100/100",
+      "imageHint": "realistic portrait"
     },
     {
-      "id": "testimonial-6",
-      "description": "Portrait of a person in a business suit",
-      "imageUrl": "https://picsum.photos/seed/person6/100/100",
-      "imageHint": "person suit"
+      "id": "testimonial-10",
+      "description": "Photorealistic portrait of a woman in a lab coat, with a confident expression",
+      "imageUrl": "https://picsum.photos/seed/person10/100/100",
+      "imageHint": "realistic scientist"
     },
     {
-      "id": "testimonial-7",
-      "description": "Portrait of a person wearing headphones",
-      "imageUrl": "https://picsum.photos/seed/person7/100/100",
-      "imageHint": "person headphones"
+      "id": "testimonial-11",
+      "description": "Photorealistic portrait of a woman with a hard hat, smiling",
+      "imageUrl": "https://picsum.photos/seed/person11/100/100",
+      "imageHint": "realistic engineer"
     },
     {
-      "id": "testimonial-8",
-      "description": "Portrait of a smiling person",
-      "imageUrl": "https://picsum.photos/seed/person8/100/100",
-      "imageHint": "person smiling"
+      "id": "testimonial-12",
+      "description": "Photorealistic portrait of a young woman with a creative haircut",
+      "imageUrl": "https://picsum.photos/seed/person12/100/100",
+      "imageHint": "realistic person"
     },
     {
       "id": "about-team",
-      "description": "A diverse group of people collaborating in a modern office",
-      "imageUrl": "https://picsum.photos/seed/team1/600/400",
-      "imageHint": "team collaboration"
+      "description": "Photorealistic image of a diverse group of professionals in a futuristic office, looking at a holographic projection",
+      "imageUrl": "https://picsum.photos/seed/team2/600/400",
+      "imageHint": "realistic team meeting"
     },
     {
       "id": "portfolio-user",
-      "description": "Avatar for a user portfolio",
-      "imageUrl": "https://picsum.photos/seed/user-avatar/100/100",
-      "imageHint": "user avatar"
+      "description": "Hyper-realistic 3D avatar of a person with neutral expression",
+      "imageUrl": "https://picsum.photos/seed/user-avatar2/100/100",
+      "imageHint": "realistic avatar"
     }
   ]
 }
