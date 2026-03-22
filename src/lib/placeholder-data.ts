@@ -2,156 +2,156 @@ import { MarketCategory, Testimonial, FaqItem, Portfolio } from './types';
 
 export const marketCategories: MarketCategory[] = [
   {
-    id: 'market-geopolitics',
-    title: 'Geopolitical Futures',
-    description: 'Trade on election outcomes, international treaties, and shifts in global power dynamics.',
-    imageId: 'market-geopolitics',
+    id: 'market-space-exploration',
+    title: 'Space Exploration',
+    description: 'Predict milestones in space travel, from the first crewed mission to Mars to the discovery of exoplanetary life.',
+    imageId: 'market-space-exploration',
   },
   {
-    id: 'market-entertainment',
-    title: 'Entertainment & Culture',
-    description: 'Predict box office hits, music award winners, and viral social media trends.',
-    imageId: 'market-entertainment',
+    id: 'market-ai-consciousness',
+    title: 'AI & Consciousness',
+    description: 'Trade on the frontiers of artificial intelligence, including the development of AGI and passing the Turing Test.',
+    imageId: 'market-ai-consciousness',
   },
   {
-    id: 'market-environment',
-    title: 'Climate & Environment',
-    description: 'Forecast carbon emission levels, adoption rates of green technology, and the impact of climate policies.',
-    imageId: 'market-environment',
+    id: 'market-longevity',
+    title: 'Biotech & Longevity',
+    description: 'Forecast breakthroughs in life extension, from gene editing therapies to radical advances in regenerative medicine.',
+    imageId: 'market-longevity',
   },
   {
-    id: 'market-science',
-    title: 'Scientific Discovery',
-    description: 'Bet on major breakthroughs in physics, medicine, and space exploration.',
-    imageId: 'market-science',
+    id: 'market-virtual-economies',
+    title: 'Virtual Economies',
+    description: 'Bet on the future of digital worlds, including the market caps of major metaverses and virtual real estate values.',
+    imageId: 'market-virtual-economies',
   },
   {
-    id: 'market-economy',
-    title: 'Economic Indicators',
-    description: 'Trade on future interest rates, inflation reports, and GDP growth forecasts from major economies.',
-    imageId: 'market-economy',
+    id: 'market-advanced-materials',
+    title: 'Advanced Materials',
+    description: 'Trade on the discovery and adoption of revolutionary materials like room-temperature superconductors and graphene.',
+    imageId: 'market-advanced-materials',
   },
   {
-    id: 'market-tech',
-    title: 'Technology & Innovation',
-    description: 'Predict the next disruptive technology, from quantum computing milestones to AI advancements.',
-    imageId: 'market-tech',
+    id: 'market-neurotechnology',
+    title: 'Neurotechnology',
+    description: 'Predict the development of brain-computer interfaces, neural prosthetics, and technologies for cognitive enhancement.',
+    imageId: 'market-neurotechnology',
   },
 ];
 
 export const testimonials: Testimonial[] = [
   {
-    name: 'Jian L.',
-    handle: 'Macro Hedge Fund Analyst',
-    quote: "The economic indicator markets are a phenomenal tool for gauging real-time sentiment. It's become an essential part of my daily analysis toolkit.",
+    name: 'Dr. Aris Thorne',
+    handle: 'Astrophysicist',
+    quote: "The space exploration markets are incredibly well-informed. It's a surprisingly accurate barometer of informed consensus on major aerospace and cosmological milestones.",
     imageId: 'testimonial-13',
   },
   {
-    name: 'Isabelle R.',
-    handle: 'Film Producer',
-    quote: "I love the entertainment markets! It's a fun, engaging way to see what people are truly excited about. I've even used it to gut-check some of my own projects.",
+    name: 'Kaelen',
+    handle: 'Biohacker & Longevity Advocate',
+    quote: "Myriad's biotech markets are sharper than most analyst reports. The collective intelligence here moves faster than traditional finance.",
     imageId: 'testimonial-14',
   },
   {
-    name: 'Dr. Anya Sharma',
-    handle: 'Climate Scientist',
-    quote: "Myriad provides a fascinating look into public and expert perception of climate change progress. The data is surprisingly robust and often sparks new ideas for my own research.",
+    name: 'Synth',
+    handle: 'VR Developer & Metaverse Architect',
+    quote: 'The virtual economy markets give me a real-time pulse on where the digital frontier is heading. It’s essential data for anyone building in this space.',
     imageId: 'testimonial-15',
   },
   {
-    name: 'Marcus Cole',
-    handle: 'Tech Futurist',
-    quote: "This platform is the closest thing we have to a crystal ball for technological trends. The quality of discussion and the accuracy of the markets are top-notch.",
+    name: 'Elena Petrova',
+    handle: 'AGI Safety Researcher',
+    quote: 'The discussions and odds on the AI markets are a fascinating and sometimes sobering look at the trajectory of artificial intelligence. A crucial resource.',
     imageId: 'testimonial-16',
   },
 ];
 
 export const faqData: FaqItem[] = [
-  {
-    question: "How do you ensure market integrity and prevent manipulation?",
-    answer: "We employ a multi-layered approach, including algorithmic monitoring for unusual trading patterns, volume-based position limits, and a reputation system for traders. Our resolution process is transparent and based on pre-determined, unimpeachable sources."
+    {
+    question: "How are markets with subjective outcomes resolved?",
+    answer: "For markets where the outcome isn't a simple number, we designate a trusted, independent oracle or a panel of experts at the time of market creation. Their judgment, based on pre-defined criteria, is final. All resolution criteria are transparently listed on the market page."
   },
   {
-    question: "Can I create my own prediction market?",
-    answer: "We are currently testing a user-generated markets feature with a select group of high-reputation users. We plan to roll this out to the wider community in the future, with strict guidelines to ensure market quality and resolvability."
+    question: "What are your data sources for resolving markets?",
+    answer: "Each market's resolution source is specified upfront. We use a hierarchy of reliable sources, such as official government statistics, reports from major scientific bodies (like NASA or WHO), and data feeds from established financial markets."
   },
   {
-    question: "What is the 'wisdom of the crowd' and how does it apply here?",
-    answer: "The 'wisdom of the crowd' is the idea that the average prediction from a large, diverse group of people is often more accurate than that of any individual expert. Our platform harnesses this by aggregating the forecasts of thousands of users into a single, real-time probability."
+    question: "How does Myriad make money?",
+    answer: "We believe in aligning our success with our users'. We charge a small, variable fee (typically 1-2%) only on your net profits from a market. If you don't make a profit, you don't pay a fee. There are no fees on trades, deposits, or withdrawals."
+  },
+    {
+    question: "Is this platform regulated?",
+    answer: "We operate in compliance with all applicable regulations in the jurisdictions we serve. Our platform is not available in regions where prediction markets are restricted. We use robust KYC/AML procedures to ensure a safe and legal trading environment."
   },
   {
-    question: "What are 'Points' markets vs 'USD₮' markets?",
-    answer: "Points markets use a non-monetary currency for you to practice and compete on leaderboards without financial risk. USD₮ (Tether) markets are real-money markets where your profits and losses have tangible value."
-  },
-  {
-    question: "How are fees calculated?",
-    answer: "We charge a 2% fee only on your net winnings when you close a position or when a market resolves. There are no fees for trading, depositing, or withdrawing funds. If you lose on a trade, you pay no fees."
+    question: "Can I use bots or APIs to trade?",
+    answer: "Yes. We offer a comprehensive REST and WebSocket API for professional traders and developers to build automated trading strategies and integrate our data into their own applications. You can find the documentation in our Resources section."
   }
 ];
 
 export const userPortfolio: Portfolio = {
-  totalValue: 42150.75,
-  totalPnl: 12150.75,
-  pnlPercentage: 40.5,
+  totalValue: 78320.00,
+  totalPnl: 28320.00,
+  pnlPercentage: 56.64,
   openPositions: [
     {
       id: 'p1',
-      event: "Will the US Federal Reserve cut interest rates in the next meeting?",
+      event: "Will SpaceX land a crewed mission on Mars by 2035?",
       outcome: 'Yes',
-      shares: 1500,
-      entryPrice: 0.30,
-      currentPrice: 0.45,
-      value: 675,
-      pnl: 225,
+      shares: 5000,
+      entryPrice: 0.25,
+      currentPrice: 0.38,
+      value: 1900,
+      pnl: 650,
     },
     {
       id: 'p2',
-      event: "Will 'Dune: Part Three' gross over $1 billion worldwide?",
+      event: "Will a general AI pass a rigorous, public Turing Test by 2030?",
       outcome: 'Yes',
-      shares: 1000,
-      entryPrice: 0.70,
-      currentPrice: 0.82,
-      value: 820,
-      pnl: 120,
+      shares: 10000,
+      entryPrice: 0.50,
+      currentPrice: 0.62,
+      value: 6200,
+      pnl: 1200,
     },
     {
       id: 'p3',
-      event: 'Will global carbon emissions from energy production decrease year-over-year?',
+      event: 'Will a room-temperature superconductor be commercially available by 2028?',
       outcome: 'No',
       shares: 2000,
-      entryPrice: 0.65,
-      currentPrice: 0.55,
-      value: 1100,
-      pnl: -200,
+      entryPrice: 0.90,
+      currentPrice: 0.75,
+      value: 1500,
+      pnl: 300,
     },
   ],
   tradeHistory: [
     {
       id: 't4',
-      event: "Will the US Federal Reserve cut interest rates in the next meeting?",
+      event: "Will SpaceX land a crewed mission on Mars by 2035?",
       type: 'Buy',
       outcome: 'Yes',
-      shares: 1500,
-      price: 0.30,
-      date: '2024-07-01',
+      shares: 5000,
+      price: 0.25,
+      date: '2024-05-10',
     },
     {
       id: 't5',
-      event: "Will 'Dune: Part Three' gross over $1 billion worldwide?",
+      event: "Will a general AI pass a rigorous, public Turing Test by 2030?",
       type: 'Buy',
       outcome: 'Yes',
-      shares: 1000,
-      price: 0.70,
-      date: '2024-06-28',
+      shares: 10000,
+      price: 0.50,
+      date: '2024-05-12',
     },
      {
       id: 't6',
-      event: 'Will global carbon emissions from energy production decrease year-over-year?',
+      event: 'Will a room-temperature superconductor be commercially available by 2028?',
       type: 'Sell',
       outcome: 'No',
       shares: 2000,
-      price: 0.65,
-      date: '2024-06-25',
+      price: 0.90,
+      date: '2024-06-15',
     },
   ],
 };

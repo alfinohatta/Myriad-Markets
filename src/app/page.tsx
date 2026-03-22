@@ -99,9 +99,21 @@ function MarketsSection() {
 
 function AboutSection() {
   const aboutImage = PlaceHolderImages.find(p => p.id === 'about-hyperrealistic');
+  const backgroundImage = PlaceHolderImages.find(p => p.id === 'section-background-texture');
+
   return (
-    <section id="about" className="py-16 md:py-24 bg-secondary">
-      <div className="container grid md:grid-cols-2 gap-12 items-center">
+    <section id="about" className="relative py-16 md:py-24">
+      {backgroundImage && (
+        <Image
+          src={backgroundImage.imageUrl}
+          alt={backgroundImage.description}
+          fill
+          className="object-cover"
+          data-ai-hint={backgroundImage.imageHint}
+        />
+      )}
+      <div className="absolute inset-0 bg-background/80" />
+      <div className="relative container grid md:grid-cols-2 gap-12 items-center">
         <div className="order-2 md:order-1">
           <h2 className="font-headline text-3xl md:text-4xl font-bold">
             The Power of Collective Insight
@@ -212,9 +224,20 @@ function PricingSection() {
 }
 
 function TestimonialsSection() {
+    const backgroundImage = PlaceHolderImages.find(p => p.id === 'section-background-texture');
   return (
-    <section id="testimonials" className="py-16 md:py-24 bg-secondary">
-      <div className="container">
+    <section id="testimonials" className="relative py-16 md:py-24">
+        {backgroundImage && (
+            <Image
+            src={backgroundImage.imageUrl}
+            alt={backgroundImage.description}
+            fill
+            className="object-cover"
+            data-ai-hint={backgroundImage.imageHint}
+            />
+        )}
+        <div className="absolute inset-0 bg-background/80" />
+      <div className="relative container">
         <div className="text-center">
           <h2 className="font-headline text-3xl md:text-4xl font-bold">
             Trusted by Forecasters
