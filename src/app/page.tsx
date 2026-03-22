@@ -123,12 +123,6 @@ function AboutSection() {
                 <strong className="font-semibold">Live Odds:</strong> Market prices reflect the crowd's wisdom, updating in real-time.
               </span>
             </li>
-            <li className="flex items-start">
-              <CheckCircle className="h-6 w-6 text-primary mr-3 mt-1 shrink-0" />
-              <span>
-                <strong className="font-semibold">AI-Powered Insights:</strong> Use our unique AI tool to analyze complex events and gain an edge.
-              </span>
-            </li>
           </ul>
         </div>
         <div className="order-1 md:order-2">

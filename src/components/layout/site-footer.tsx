@@ -22,7 +22,6 @@ export function SiteFooter() {
             <h4 className="font-headline font-semibold">Platform</h4>
             <ul className="mt-4 space-y-2">
               <li><Link href="/#markets" className="text-foreground/70 hover:text-foreground">Markets</Link></li>
-              <li><Link href="/insights" className="text-foreground/70 hover:text-foreground">AI Insights</Link></li>
               <li><Link href="/portfolio" className="text-foreground/70 hover:text-foreground">Portfolio</Link></li>
               <li><Link href="/#pricing" className="text-foreground/70 hover:text-foreground">Pricing</Link></li>
             </ul>

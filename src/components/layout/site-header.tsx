@@ -17,7 +17,6 @@ import { Menu, X } from "lucide-react";
 const navLinks = [
   { title: "Home", href: "/" },
   { title: "Markets", href: "/#markets" },
-  { title: "AI Insights", href: "/insights" },
   { title: "Portfolio", href: "/portfolio" },
   { title: "About", href: "/#about" },
   { title: "Pricing", href: "/#pricing" },
