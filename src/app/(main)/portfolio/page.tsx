@@ -49,7 +49,7 @@ export default function PortfolioPage() {
               <CardTitle className="text-sm font-medium">
                 Profit & Loss
               </CardTitle>
-              <span className={cn("text-sm", totalPnl >= 0 ? "text-green-500" : "text-red-500")}>
+              <span className={cn("text-sm", totalPnl >= 0 ? "text-success" : "text-destructive")}>
                 {totalPnl >= 0 ? "▲" : "▼"}
               </span>
             </CardHeader>
@@ -65,7 +65,7 @@ export default function PortfolioPage() {
           <Card>
             <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
               <CardTitle className="text-sm font-medium">P/L %</CardTitle>
-               <span className={cn("text-sm", pnlPercentage >= 0 ? "text-green-500" : "text-red-500")}>
+               <span className={cn("text-sm", pnlPercentage >= 0 ? "text-success" : "text-destructive")}>
                 {pnlPercentage >= 0 ? <ArrowUpRight className="h-4 w-4"/> : <ArrowDownRight className="h-4 w-4"/>}
               </span>
             </CardHeader>
@@ -124,7 +124,7 @@ export default function PortfolioPage() {
                       <TableRow key={pos.id}>
                         <TableCell className="font-medium">{pos.event}</TableCell>
                         <TableCell className="text-center">
-                          <Badge variant={pos.outcome === "Yes" ? "default" : "secondary"} className={pos.outcome === "Yes" ? "bg-green-100 text-green-800" : "bg-red-100 text-red-800"}>
+                          <Badge variant={pos.outcome === "Yes" ? "success" : "destructive"}>
                             {pos.outcome}
                           </Badge>
                         </TableCell>
@@ -132,7 +132,7 @@ export default function PortfolioPage() {
                         <TableCell className="text-right">${pos.entryPrice.toFixed(2)}</TableCell>
                         <TableCell className="text-right">${pos.currentPrice.toFixed(2)}</TableCell>
                         <TableCell className="text-right">${pos.value.toFixed(2)}</TableCell>
-                        <TableCell className={cn("text-right font-medium", pos.pnl >= 0 ? 'text-green-600' : 'text-red-600')}>
+                        <TableCell className={cn("text-right font-medium", pos.pnl >= 0 ? 'text-success' : 'text-destructive')}>
                           ${pos.pnl.toFixed(2)}
                         </TableCell>
                       </TableRow>
